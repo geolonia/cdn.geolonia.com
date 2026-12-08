@@ -49,7 +49,8 @@ jobs:
             --exclude "embed/*" \
             --exclude "maps-suite/*" \
             --exclude "mach-gl/*" \
-            --exclude "machgl/*"
+            --exclude "machgl/*" \
+            --exclude "japanese-admins/*"
 
           # Deploy mvt tiles (requires special header for automatic compression)
           # can set max-age to 1 day here because
