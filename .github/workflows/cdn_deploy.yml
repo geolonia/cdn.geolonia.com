@@ -50,7 +50,8 @@ jobs:
             --exclude "maps-suite/*" \
             --exclude "mach-gl/*" \
             --exclude "machgl/*" \
-            --exclude "japanese-admins/*"
+            --exclude "japanese-admins/*" \
+            --exclude "e-stat-boundary-2020/*"
 
           # Deploy mvt tiles (requires special header for automatic compression)
           # can set max-age to 1 day here because
